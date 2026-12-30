@@ -676,5 +676,10 @@
   }
 })();
 </script>
+<div style="text-align:center;padding:12px;font-size:14px;opacity:.75">アクセス数：<span id="visit-count">…</span></div>
+<script data-goatcounter="https://auchan777.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+fetch('https://auchan777.goatcounter.com/counter/TOTAL.json').then(r=>r.json()).then(d=>{var e=document.getElementById('visit-count');if(e&&d.count)e.textContent=d.count;}).catch(function(){});
+</script>
 </body>
 </html>
